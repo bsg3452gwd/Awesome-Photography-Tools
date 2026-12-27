@@ -73,6 +73,7 @@ A curated list of photography tools and websites for researching cameras and len
 - [Halide](https://halide.cam) - Manual camera app for iPhone with RAW capture, exposure controls, and focus tools.
 - [Snapseed](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed) - Free Google photo editor for mobile with selective adjustments, RAW support, and film-style looks.
 - [VSCO](https://www.vsco.co) - Mobile photo editor and community known for film-inspired presets and color tools.
+- [Cambler](https://cambler.app) - Mobile camera app for iPhone and Android simulating 39 classic CCD digicam, 35mm film, instant, and MiniDV bodies with 5 prime lenses and manual exposure controls.
 
 ## Metadata and Utilities
 
