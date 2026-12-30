@@ -80,6 +80,7 @@ A curated list of photography tools and websites for researching cameras and len
 - [GeoSetter](https://geosetter.de/en/) - Windows tool for viewing photos on a map and writing GPS coordinates into image metadata.
 - [Exif.tools](https://exif.tools) - Online viewer for inspecting EXIF and other metadata embedded in uploaded photos.
 - [LRTimelapse](https://lrtimelapse.com) - Time-lapse workflow tool for holy-grail transitions, deflicker, and Lightroom-based sequencing.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) - Compose two photos into a branded casting-board PNG in the browser for free; AI video generation is separate and paid.
 
 ## Contributing
 
